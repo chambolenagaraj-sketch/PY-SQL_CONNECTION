@@ -107,7 +107,7 @@ while True:
             mydb.commit()
 
             print("Column Modified Successfully.")
-
+# dinner done
         # EXIT
         case 7:
             print("Thank You!")
